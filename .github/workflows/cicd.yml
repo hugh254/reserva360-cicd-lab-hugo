@@ -94,7 +94,7 @@ jobs:
       - name: Instalar dependencias
         run: npm ci
 
-      # SOLUCIÓN AL ERROR "Cannot GET /" VISTO EN CLASE: probando
+      # SOLUCIÓN AL ERROR "Cannot GET /" VISTO EN CLASE: probando II
       # Restauramos en dist/ exactamente el artefacto compilado en el job 'build'
       - name: Descargar artefacto de build (dist/)
         uses: actions/download-artifact@v4
