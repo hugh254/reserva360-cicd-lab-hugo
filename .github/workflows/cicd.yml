@@ -2,9 +2,9 @@ name: Reserva360 CI-CD
 
 on:
   pull_request:
-    branches: [main]
+    branches: [master]
   push:
-    branches: [main]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
@@ -122,7 +122,7 @@ jobs:
   deploy:
     name: Deploy to Render
     needs: [build, unit-tests, api-tests, ui-tests]
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     steps:
       - name: Solicitar despliegue a Render
